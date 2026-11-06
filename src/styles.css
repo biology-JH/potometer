@@ -873,3 +873,62 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline-color: #8ca
   .simulation-header-copy h1 { font-size: clamp(33px, 9.2vw, 44px); line-height: .97; }
   .intro-band { min-height: 0; align-items: flex-start; margin-bottom: 24px; }
 }
+
+
+/* Printable offline worksheet export actions. */
+.protocol-hero-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 12px 17px;
+  border: 1px solid rgba(232, 241, 220, .68);
+  border-radius: 999px;
+  background: #f1f5e8;
+  box-shadow: 0 8px 22px rgba(11, 37, 24, .18);
+  color: #244b34;
+  font-size: 14px;
+  font-weight: 760;
+  text-decoration: none;
+  transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+.protocol-download-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.protocol-download-actions .protocol-hero-download { margin-top: 0; }
+.protocol-hero-download-secondary { border-color: rgba(232, 241, 220, .5); background: rgba(27, 64, 44, .76); color: #f4f6e9; }
+.protocol-hero-download-secondary:hover { background: #315b42; }
+.protocol-hero-download:hover {
+  transform: translateY(-1px);
+  background: #ffffff;
+  box-shadow: 0 11px 26px rgba(11, 37, 24, .23);
+}
+.protocol-hero-download span { font-size: 17px; line-height: 1; }
+.protocol-hero-download:focus-visible,
+.intro-worksheet-link:focus-visible {
+  outline: 3px solid #dcebbd;
+  outline-offset: 3px;
+}
+.intro-worksheet-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  margin-left: 14px;
+  padding: 7px 10px;
+  border: 1px solid #d3dfce;
+  border-radius: 8px;
+  background: #f5f8f1;
+  color: #315e40;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background .18s ease, border-color .18s ease;
+}
+.intro-download-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 13px; }
+.intro-download-actions .intro-worksheet-link { margin: 0; }
+.intro-worksheet-link:hover { background: #eaf1e6; border-color: #a6bd9e; }
+
+@media (max-width: 760px) {
+  .protocol-download-actions { gap: 8px; margin-top: 15px; }
+  .protocol-hero-download { padding: 10px 14px; font-size: 12px; }
+  .intro-download-actions { margin-top: 10px; }
+}

@@ -327,6 +327,10 @@ function SimulationLab() {
             <p className="eyebrow"><span className="eyebrow-line" /> WATER UPTAKE AS A TRANSPIRATION PROXY</p>
             <p className="intro-description">Investigate leaf gas exchange with a bubble potometer. Change the conditions and track water uptake—an indirect estimate of transpiration.</p>
             <a className="intro-protocol-link" href="/student-protocol/">Open the student protocol <span aria-hidden="true">→</span></a>
+            <div className="intro-download-actions">
+              <a className="intro-worksheet-link" href="/downloads/IB_Biology_B3.1_Potometer_Worksheet.pdf" download>English worksheet PDF <span aria-hidden="true">↓</span></a>
+              <a className="intro-worksheet-link" href="/downloads/IB_Biology_B3.1_Potometer_Worksheet_Bilingual_TC.pdf" download>Bilingual · 繁體中文版 <span aria-hidden="true">↓</span></a>
+            </div>
           </div>
           <div className="protocol-stamp" aria-label="IB Biology B3.1 gas exchange, bubble potometer practical">
             <span className="stamp-ring"><Droplets size={21} strokeWidth={1.6} /></span>

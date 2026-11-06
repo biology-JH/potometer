@@ -38,6 +38,14 @@ export function StudentProtocol() {
           <p className="protocol-hero-eyebrow"><span /> IB BIOLOGY · B3.1 GAS EXCHANGE</p>
           <h1 id="protocol-title">Student<br /><em>protocol.</em></h1>
           <p>Bubble potometer · Transpiration investigation</p>
+          <div className="protocol-download-actions">
+            <a className="protocol-hero-download" href="/downloads/IB_Biology_B3.1_Potometer_Worksheet.pdf" download>
+              English worksheet (PDF) <span aria-hidden="true">↓</span>
+            </a>
+            <a className="protocol-hero-download protocol-hero-download-secondary" href="/downloads/IB_Biology_B3.1_Potometer_Worksheet_Bilingual_TC.pdf" download>
+              Bilingual · 繁體中文版 <span aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
       </header>
 
