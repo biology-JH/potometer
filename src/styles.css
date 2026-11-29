@@ -927,6 +927,17 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline-color: #8ca
 .intro-download-actions .intro-worksheet-link { margin: 0; }
 .intro-worksheet-link:hover { background: #eaf1e6; border-color: #a6bd9e; }
 
+.protocol-author-credit {
+  display: flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0;
+  color: #24372c;
+}
+.protocol-author-credit img { display: block; width: 50px; height: 50px; flex: 0 0 50px; object-fit: contain; }
+.protocol-author-credit strong { font-size: 22px; font-weight: 700; line-height: 1.2; }
+
 @media (max-width: 760px) {
   .protocol-download-actions { gap: 8px; margin-top: 15px; }
   .protocol-hero-download { padding: 10px 14px; font-size: 12px; }

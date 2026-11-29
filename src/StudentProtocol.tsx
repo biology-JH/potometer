@@ -197,6 +197,11 @@ export function StudentProtocol() {
           <a href="https://doi.org/10.1525/abt.2017.79.3.238" target="_blank" rel="noreferrer">Pawar · Potometer measurement <ArrowUpRight size={15} /></a>
         </section>
 
+        <div className="protocol-author-credit">
+          <img src="/assets/giraffe-credit.gif" alt="" width={50} height={50} />
+          <strong>Created by Ms. Joyce Ho</strong>
+        </div>
+
         <div className="protocol-end-link"><a href="/" className="protocol-back"><ArrowLeft size={17} /> Return to the simulation</a><span>IB BIOLOGY · B3.1 GAS EXCHANGE</span></div>
       </main>
     </div>
