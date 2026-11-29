@@ -315,7 +315,7 @@ function SimulationLab() {
 
       <main className="page-main">
         <figure className="simulation-header-figure">
-          <img src="/simulation-header-clean.png" alt="A young green plant growing above a bright band of foliage" className="simulation-header-image" fetchPriority="high" />
+          <img src="/manus-storage/simulation-header-clean_d8c17c41.png" alt="A young green plant growing above a bright band of foliage" className="simulation-header-image" fetchPriority="high" />
           <div className="simulation-header-shade" aria-hidden="true" />
           <figcaption className="simulation-header-copy">
             <span className="simulation-header-eyebrow">IB BIOLOGY · B3.1 GAS EXCHANGE</span>
@@ -451,6 +451,11 @@ function SimulationLab() {
           </div>
           <div className="model-equation-card"><span>SIMPLIFIED RATE MODEL</span><strong>2.2 × fT × fL × fW × fVPD × fP</strong><small>Temperature · light · wind · vapor-pressure deficit · plant profile</small><small className="model-disclaimer">Illustrative relative response; not calibrated to a species.</small></div>
         </section>
+
+        <div className="protocol-author-credit">
+          <img src="/assets/giraffe-credit.gif" alt="" width={50} height={50} />
+          <strong>Created by Ms. Joyce Ho</strong>
+        </div>
 
         <div className="status-line" role="status" aria-live="polite"><span className="status-pulse" />{message}</div>
       </main>
