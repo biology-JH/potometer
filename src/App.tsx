@@ -315,7 +315,7 @@ function SimulationLab() {
 
       <main className="page-main">
         <figure className="simulation-header-figure">
-          <img src="/manus-storage/simulation-header-clean_d8c17c41.png" alt="A young green plant growing above a bright band of foliage" className="simulation-header-image" fetchPriority="high" />
+          <img src="/simulation-header-clean.png" alt="A young green plant growing above a bright band of foliage" className="simulation-header-image" fetchPriority="high" />
           <div className="simulation-header-shade" aria-hidden="true" />
           <figcaption className="simulation-header-copy">
             <span className="simulation-header-eyebrow">IB BIOLOGY · B3.1 GAS EXCHANGE</span>
